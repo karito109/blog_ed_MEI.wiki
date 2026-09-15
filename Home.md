@@ -1,1 +1,2 @@
-Welcome to the blog_ed_MEI wiki!
+## Projecte Guiat. Iniciació
+
