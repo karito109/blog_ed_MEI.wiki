@@ -19,7 +19,7 @@
 
 <img width="749" height="852" alt="{BF197B2E-728B-4CB9-B5DB-BE0EB36A089A}" src="https://github.com/user-attachments/assets/5a3f463e-68c5-4bf6-bcb4-e6839600592c" />
 
-## Què hem vist?
+# Què hem vist?
 - Punt clau 1: L'ordre git clone permet copiar un repositori existent al nostre ordinador.
 - Punt clau 2: En clonar-lo, obtenim els fitxers del projecte i el seu historial de versions.
 - Punt clau 3: Permet treballar localment i sincronitzar els canvis amb el repositori remot.
