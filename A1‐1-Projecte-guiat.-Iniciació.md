@@ -1,3 +1,5 @@
+# A1-1 Projecte guiat. Iniciació
+
 * Explorar l'estructura del projecte de Flask; identificar els diferents tipus de fitxers.
 
 L'estructura del projecte està així perquè està més ordenada i compartimenta la feina.
