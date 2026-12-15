@@ -22,7 +22,7 @@
 
 <img width="529" height="254" alt="{40605505-911E-4E48-A955-150DF398D1C5}" src="https://github.com/user-attachments/assets/34801d38-b84d-4a08-84b9-fc4944d0281b" />
 
-## Què hem vist?
+# Què hem vist?
 - Punt clau 1: Git és un sistema de control de versions que permet guardar els canvis d’un projecte.
 - Punt clau 2: Els commits serveixen per registrar els canvis i recuperar versions anteriors.
 - Punt clau 3: Git permet mantenir un historial de modificacions i organitzar millor el treball.
