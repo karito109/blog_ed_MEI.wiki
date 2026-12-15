@@ -6,3 +6,4 @@
 4. [A1-1.4 Entorno virtual](https://github.com/karito109/blog_ed_MEI/wiki/A1%E2%80%901.4-Entorn-virtual)
 5. [A1-1.5 Lista de requerimientos funcionales](https://github.com/karito109/blog_ed_MEI/wiki/A1%E2%80%901.5-Lista-de-requerimientos-funcionales)
 6. [A1‐1.6 Projectes y Labels](https://github.com/karito109/blog_ed_MEI/wiki/A1%E2%80%901.6-Projectes-y-Labels)
+7. [A1-1.7 Històries d'usuari](https://github.com/karito109/blog_ed_MEI/wiki/A1%E2%80%901.7-Hist%C3%B2ries-d'usuari)
