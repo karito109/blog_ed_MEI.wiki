@@ -9,7 +9,7 @@ Només entrar a la carpeta tutorial, hi ha fitxers ocults, com ara el .gitignore
 La carpeta de Flaskr: els .pi són els programes que hi ha; després .sql és la base de dades que s'està utilitzant; la carpeta de templates és el backend i el frontend; després la d'auth és allò de login i registrar-se.
 
 La carpeta de tests, que és bàsicament per fer proves de tot.
-## Què hem vist?
+# Què hem vist?
 
 - Punt clau 1: Hem conegut l’estructura d’un projecte Flask i els diferents fitxers que conté.
 - Punt clau 2: Hem vist fitxers com README, .gitignore i pyproject.toml, que serveixen per documentar el projecte i gestionar-ne la configuració.
